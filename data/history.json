@@ -1,36 +1,6 @@
 {
   "sent_papers": [
     {
-      "url": "https://www.kdnuggets.com/5-docker-containers-you-need-for-a-home-ai-lab",
-      "title": "5 Docker Containers You Need for a Home AI Lab",
-      "sent_at": "2026-10-30T09:50:19.146546+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/sunshine-group-lai-5-900-ty-dong-sau-9-thang-5138914.html",
-      "title": "Sunshine Group lãi 5.900 tỷ đồng sau 9 tháng",
-      "sent_at": "2026-10-31T09:42:41.029617+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/gia-usd-ngan-hang-xuong-duoi-26-000-dong-5139037.html",
-      "title": "Giá USD ngân hàng xuống dưới 26.000 đồng",
-      "sent_at": "2026-10-31T09:42:41.029617+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/hue-chi-60-ty-dong-tu-bo-lang-chua-nguyen-5138973.html",
-      "title": "Huế chi 60 tỷ đồng tu bổ lăng chúa Nguyễn",
-      "sent_at": "2026-10-31T09:42:41.029617+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/rac-tu-long-tom-hum-bua-vay-bo-bien-cam-ranh-5138277.html",
-      "title": "Rác từ lồng tôm hùm bủa vây bờ biển Cam Ranh",
-      "sent_at": "2026-10-31T09:42:41.029617+07:00"
-    },
-    {
-      "url": "https://huggingface.co/papers/2610.38293",
-      "title": "EPSBench: Benchmarking LLM Agents for Earnings Forecasting",
-      "sent_at": "2026-10-31T09:42:41.029617+07:00"
-    },
-    {
       "url": "https://huggingface.co/papers/2610.38681",
       "title": "Weaken to Strengthen: Weakening-Induced On-Policy Self-Distillation for Large Reasoning Models",
       "sent_at": "2026-10-31T09:42:41.029617+07:00"
@@ -1499,6 +1469,36 @@
       "url": "https://www.kdnuggets.com/10-github-repositories-to-master-ai-decision-models",
       "title": "10 GitHub Repositories to Master AI Decision Models",
       "sent_at": "2026-11-28T11:54:31.448628+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/quan-diem-ap-thue-kho-bi-thach-thuc-cua-ong-trump-5150057.html",
+      "title": "Quan điểm áp thuế khó bị thách thức của ông Trump",
+      "sent_at": "2026-11-29T10:54:25.409636+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html",
+      "title": "Chuyên gia dự báo giá vàng tăng trở lại vào tuần tới",
+      "sent_at": "2026-11-29T10:54:25.409636+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/ky-uc-ve-kien-truc-su-giup-hoi-an-hoi-sinh-5149792.html",
+      "title": "Ký ức về kiến trúc sư giúp Hội An hồi sinh",
+      "sent_at": "2026-11-29T10:54:25.409636+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/giai-cuu-20-tre-mam-non-khi-nuoc-tran-vao-lop-5150071.html",
+      "title": "Giải cứu 20 trẻ mầm non khi nước tràn vào lớp",
+      "sent_at": "2026-11-29T10:54:25.409636+07:00"
+    },
+    {
+      "url": "https://huggingface.co/papers/2611.30723",
+      "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
+      "sent_at": "2026-11-29T10:54:25.409636+07:00"
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "sent_at": "2026-11-29T10:54:25.409636+07:00"
     }
   ]
 }
