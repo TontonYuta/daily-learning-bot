@@ -1,36 +1,6 @@
 {
   "sent_papers": [
     {
-      "url": "https://huggingface.co/papers/2610.38681",
-      "title": "Weaken to Strengthen: Weakening-Induced On-Policy Self-Distillation for Large Reasoning Models",
-      "sent_at": "2026-10-31T09:42:41.029617+07:00"
-    },
-    {
-      "url": "https://lucaskostka.com/posts/ai-challenges-more-than-devs",
-      "title": "Product Managers aren't safe either",
-      "sent_at": "2026-10-31T09:42:41.029617+07:00"
-    },
-    {
-      "url": "https://github.com/emrehangorgec/awesome-llm-on-anything",
-      "title": "Language models running locally on hardware that has no business running them",
-      "sent_at": "2026-10-31T09:42:41.029617+07:00"
-    },
-    {
-      "url": "https://community.openai.com/t/daybreak-blue-data-use-to-improve-models/1411182",
-      "title": "OpenAI to force data sharing for Daybreak blue users even when users opt out",
-      "sent_at": "2026-10-31T09:42:41.029617+07:00"
-    },
-    {
-      "url": "https://flowingdata.com/2026/10/30/worst-halloween-candies-according-to-the-data",
-      "title": "Worst Halloween candies, according to the data",
-      "sent_at": "2026-10-31T09:42:41.029617+07:00"
-    },
-    {
-      "url": "https://www.kdnuggets.com/vibe-coding-a-classic-game-building-breakout-step-by-step-with-an-ai-assistant",
-      "title": "Vibe Coding a Classic Game: Building Breakout Step by Step with an AI Assistant",
-      "sent_at": "2026-10-31T09:42:41.029617+07:00"
-    },
-    {
       "url": "https://www.kdnuggets.com/silent-data-errors-that-survive-every-cleaning-pipeline",
       "title": "Silent Data Errors That Survive Every Cleaning Pipeline",
       "sent_at": "2026-10-31T09:42:41.029617+07:00"
@@ -1499,6 +1469,36 @@
       "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
       "sent_at": "2026-11-29T10:54:25.409636+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/bo-tai-chinh-yeu-cau-cong-khai-cach-tinh-grdp-5150456.html",
+      "title": "Bộ Tài chính yêu cầu công khai cách tính GRDP",
+      "sent_at": "2026-11-30T11:27:01.518395+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/nhan-vien-ngan-hang-lam-tiktoker-huy-dong-von-5150298.html",
+      "title": "Nhân viên ngân hàng làm TikToker huy động vốn",
+      "sent_at": "2026-11-30T11:27:01.518395+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/thuy-loi-hinh-cau-dat-vao-bo-bien-quang-ngai-5150385.html",
+      "title": "Thủy lôi hình cầu dạt vào bờ biển Quảng Ngãi",
+      "sent_at": "2026-11-30T11:27:01.518395+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/ha-noi-dieu-chinh-quy-hoach-66-ha-quanh-ho-guom-5150311.html",
+      "title": "Hà Nội điều chỉnh quy hoạch 66 ha quanh Hồ Gươm",
+      "sent_at": "2026-11-30T11:27:01.518395+07:00"
+    },
+    {
+      "url": "https://huggingface.co/papers/2611.36203",
+      "title": "StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos",
+      "sent_at": "2026-11-30T11:27:01.518395+07:00"
+    },
+    {
+      "url": "https://huggingface.co/papers/2611.35081",
+      "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+      "sent_at": "2026-11-30T11:27:01.518395+07:00"
     }
   ]
 }
