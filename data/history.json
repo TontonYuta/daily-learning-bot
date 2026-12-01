@@ -1,51 +1,6 @@
 {
   "sent_papers": [
     {
-      "url": "https://www.kdnuggets.com/silent-data-errors-that-survive-every-cleaning-pipeline",
-      "title": "Silent Data Errors That Survive Every Cleaning Pipeline",
-      "sent_at": "2026-10-31T09:42:41.029617+07:00"
-    },
-    {
-      "url": "https://www.oreilly.com/library/view/site-reliability-engineering/9798341607675",
-      "title": "Site Reliability Engineering (2nd Edition)",
-      "sent_at": "2026-10-31T09:42:41.029617+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/khoi-ngoai-vua-rut-gan-mot-ty-usd-khoi-chung-khoan-viet-nam-5139224.html",
-      "title": "Khối ngoại vừa rút gần một tỷ USD khỏi chứng khoán Việt Nam",
-      "sent_at": "2026-11-01T09:30:11.306576+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/hang-trieu-dong-mot-con-ca-hac-cay-5136994.html",
-      "title": "Hàng triệu đồng một con cá hắc cấy",
-      "sent_at": "2026-11-01T09:30:11.306576+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/hau-dai-duong-ben-duyen-tren-cua-song-gianh-5139173.html",
-      "title": "Hàu đại dương bén duyên trên cửa sông Gianh",
-      "sent_at": "2026-11-01T09:30:11.306576+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/cau-can-tho-2-duoc-thiet-ke-cho-ca-duong-bo-va-duong-sat-5139218.html",
-      "title": "Cầu Cần Thơ 2 được thiết kế cho cả đường bộ và đường sắt",
-      "sent_at": "2026-11-01T09:30:11.306576+07:00"
-    },
-    {
-      "url": "https://huggingface.co/papers/2610.39293",
-      "title": "Unlocking Any-Order Generation in Pretrained Autoregressive Image Models",
-      "sent_at": "2026-11-01T09:30:11.306576+07:00"
-    },
-    {
-      "url": "https://techcrunch.com/2026/10/31/apple-ceo-says-the-company-doesnt-want-to-ship-ai-for-ais-sake",
-      "title": "Apple CEO says the company doesn’t ‘want to ship AI for AI’s sake’",
-      "sent_at": "2026-11-01T09:30:11.306576+07:00"
-    },
-    {
-      "url": "https://consumerrights.wiki/w/Proton_senior_management_prioritizes_AI_over_security",
-      "title": "Proton senior management prioritizes AI over security",
-      "sent_at": "2026-11-01T09:30:11.306576+07:00"
-    },
-    {
       "url": "https://www.honest-broker.com/p/is-the-music-business-collapsing",
       "title": "Is the Music Business Collapsing?",
       "sent_at": "2026-11-01T09:30:11.306576+07:00"
@@ -1499,6 +1454,51 @@
       "url": "https://huggingface.co/papers/2611.35081",
       "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
       "sent_at": "2026-11-30T11:27:01.518395+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/xuat-khau-sau-rieng-cao-ky-luc-tang-gap-9-lan-sau-4-nam-5151016.html",
+      "title": "Xuất khẩu sầu riêng cao kỷ lục, tăng gấp 9 lần sau 4 năm",
+      "sent_at": "2026-12-01T19:02:52.811512+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/khu-dat-tai-truong-cao-dang-duoc-ngan-hang-dau-gia-hon-400-ty-5150975.html",
+      "title": "Khu đất tại trường cao đẳng được ngân hàng đấu giá hơn 400 tỷ",
+      "sent_at": "2026-12-01T19:02:52.811512+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/vat-the-giong-thuy-loi-dat-vao-bo-bien-hue-5151138.html",
+      "title": "Vật thể giống thủy lôi dạt vào bờ biển Huế",
+      "sent_at": "2026-12-01T19:02:52.811512+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/thuong-tet-dinh-mui-tai-cac-tinh-thanh-5150594.html",
+      "title": "Thưởng Tết Đinh Mùi tại các tỉnh thành",
+      "sent_at": "2026-12-01T19:02:52.811512+07:00"
+    },
+    {
+      "url": "https://huggingface.co/papers/2611.41846",
+      "title": "Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+      "sent_at": "2026-12-01T19:02:52.811512+07:00"
+    },
+    {
+      "url": "https://huggingface.co/papers/2611.37211",
+      "title": "Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation",
+      "sent_at": "2026-12-01T19:02:52.811512+07:00"
+    },
+    {
+      "url": "https://www.kdnuggets.com/the-roadmap-to-becoming-a-data-scientist-in-2026-the-role-has-changed",
+      "title": "The Roadmap to Becoming a Data Scientist in 2026 (The Role Has Changed)",
+      "sent_at": "2026-12-01T19:02:52.811512+07:00"
+    },
+    {
+      "url": "https://www.kdnuggets.com/5-useful-python-scripts-for-building-your-first-ai-agent",
+      "title": "5 Useful Python Scripts for Building Your First AI Agent",
+      "sent_at": "2026-12-01T19:02:52.811512+07:00"
+    },
+    {
+      "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-298",
+      "title": "Data Engineering Weekly #298",
+      "sent_at": "2026-12-01T19:02:52.811512+07:00"
     }
   ]
 }
