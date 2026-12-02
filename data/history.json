@@ -1,46 +1,6 @@
 {
   "sent_papers": [
     {
-      "url": "https://www.honest-broker.com/p/is-the-music-business-collapsing",
-      "title": "Is the Music Business Collapsing?",
-      "sent_at": "2026-11-01T09:30:11.306576+07:00"
-    },
-    {
-      "url": "https://www.mprnews.org/story/2026/10/31/hermantown-approves-controversial-google-data-center-during-late-night-meeting",
-      "title": "Hermantown approves controversial Google Data Center during late night meeting",
-      "sent_at": "2026-11-01T09:30:11.306576+07:00"
-    },
-    {
-      "url": "https://arstechnica.com/gadgets/2026/10/united-airlines-ceo-doubts-supersonic-airliner-from-boom-will-be-ready-by-2029",
-      "title": "Supersonic airliner in doubt as company shifts to powering AI data centers",
-      "sent_at": "2026-11-01T09:30:11.306576+07:00"
-    },
-    {
-      "url": "https://www.semiovox.com/articles/2026/03/05/the-soft-machine",
-      "title": "The Soft Machine (1961)",
-      "sent_at": "2026-11-01T09:30:11.306576+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/bai-toan-300-ty-usd-moi-nam-de-gdp-tang-hai-chu-so-5137690.html",
-      "title": "Bài toán 300 tỷ USD mỗi năm để GDP tăng hai chữ số",
-      "sent_at": "2026-11-02T09:42:06.109994+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/vi-sao-gia-dien-thue-xang-cung-giam-5139336.html",
-      "title": "Vì sao giá điện, thuế xăng cùng giảm?",
-      "sent_at": "2026-11-02T09:42:06.109994+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/giai-ma-kien-truc-dong-tay-cua-dinh-doc-lap-5139258.html",
-      "title": "Giải mã kiến trúc Đông - Tây của Dinh Độc Lập",
-      "sent_at": "2026-11-02T09:42:06.109994+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/gan-160-ky-luc-nhiet-do-trong-thang-10-5139359.html",
-      "title": "Gần 160 kỷ lục nhiệt độ trong tháng 10",
-      "sent_at": "2026-11-02T09:42:06.109994+07:00"
-    },
-    {
       "url": "https://huggingface.co/papers/2610.40373",
       "title": "HiFOR: Hierarchical Foresight with Action-Guided World Grounding for Vision-Language-Action Model",
       "sent_at": "2026-11-02T09:42:06.109994+07:00"
@@ -1499,6 +1459,46 @@
       "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-298",
       "title": "Data Engineering Weekly #298",
       "sent_at": "2026-12-01T19:02:52.811512+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/vi-sao-chung-khoan-giam-sau-khi-nang-hang-5150758.html",
+      "title": "Vì sao chứng khoán giảm sau khi nâng hạng?",
+      "sent_at": "2026-12-03T01:25:24.045750+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/tinh-ban-hon-30-nam-cua-warren-buffett-va-bill-gates-5151531.html",
+      "title": "Tình bạn hơn 30 năm của Warren Buffett và Bill Gates",
+      "sent_at": "2026-12-03T01:25:24.045750+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/nhieu-sai-pham-trong-du-an-khien-nha-dan-cheo-leo-ben-duong-5151651.html",
+      "title": "Nhiều sai phạm trong dự án khiến nhà dân cheo leo bên đường",
+      "sent_at": "2026-12-03T01:25:24.045750+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/tp-hcm-thong-xe-duong-trong-thu-thiem-giam-un-tac-dai-lo-mai-chi-tho-5151642.html",
+      "title": "TP HCM thông xe đường trong Thủ Thiêm, giảm ùn tắc đại lộ Mai Chí Thọ",
+      "sent_at": "2026-12-03T01:25:24.045750+07:00"
+    },
+    {
+      "url": "https://huggingface.co/papers/2611.38546",
+      "title": "cosmicjellyfish: Fisher-matrix and Monte Carlo forecasts for cosmological surveys in Python and JAX",
+      "sent_at": "2026-12-03T01:25:24.045750+07:00"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.00485",
+      "title": "Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts",
+      "sent_at": "2026-12-03T01:25:24.045750+07:00"
+    },
+    {
+      "url": "https://notibuddy.app/blog/ai-and-the-era-of-the-maximum-viable-product",
+      "title": "AI and the Era of the Maximum Viable Product",
+      "sent_at": "2026-12-03T01:25:24.045750+07:00"
+    },
+    {
+      "url": "https://www.businessinsider.com/the-next-chapter-of-business-insider",
+      "title": "The next chapter of Business Insider",
+      "sent_at": "2026-12-03T01:25:24.045750+07:00"
     }
   ]
 }
