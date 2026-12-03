@@ -1,46 +1,6 @@
 {
   "sent_papers": [
     {
-      "url": "https://huggingface.co/papers/2610.40373",
-      "title": "HiFOR: Hierarchical Foresight with Action-Guided World Grounding for Vision-Language-Action Model",
-      "sent_at": "2026-11-02T09:42:06.109994+07:00"
-    },
-    {
-      "url": "https://techcrunch.com/2026/11/01/openai-might-rebrand-its-data-centers-as-ai-compute-campuses",
-      "title": "OpenAI might rebrand its data centers as ‘AI compute campuses’",
-      "sent_at": "2026-11-02T09:42:06.109994+07:00"
-    },
-    {
-      "url": "https://gnosh.ai/head-to-head.html",
-      "title": "Gnosh.ai for \"Functional AI\"; functional context management, no compaction",
-      "sent_at": "2026-11-02T09:42:06.109994+07:00"
-    },
-    {
-      "url": "https://fortune.com/2026/10/25/elizabeth-holmes-partner-billy-evans-haemanthus-blood-testing-startup-theranos",
-      "title": "\"Theranos 2.0\" startup has patents, investors but no product",
-      "sent_at": "2026-11-02T09:42:06.109994+07:00"
-    },
-    {
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/new-ai-driven-windows-malware-feeds-stolen-data-to-claude-to-rank-victims-assets-by-value-then-deletes-itself-payload-builds-custom-target-assessment-can-switch-models-if-one-refuses-or-skip-the-ai-step-entirely",
-      "title": "New AI-driven malware feeds stolen data to Claude to rank victims' assets",
-      "sent_at": "2026-11-02T09:42:06.109994+07:00"
-    },
-    {
-      "url": "https://atmos.earth/climate-solutions/this-climate-data-scientist-explains-what-the-numbers-really-mean",
-      "title": "Climate Data Scientist Explains What the Numbers Mean",
-      "sent_at": "2026-11-02T09:42:06.109994+07:00"
-    },
-    {
-      "url": "https://hackertube.org/watch/P_fHJIYENdI",
-      "title": "Reason you should still learn Machine Learning/Deep Learning, etc.",
-      "sent_at": "2026-11-02T09:42:06.109994+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/gia-vang-the-gioi-tang-manh-thoat-day-mot-nam-5139951.html",
-      "title": "Giá vàng thế giới tăng mạnh, thoát đáy một năm",
-      "sent_at": "2026-11-03T11:00:22.963359+07:00"
-    },
-    {
       "url": "https://vnexpress.net/loat-chu-tai-khoan-bong-dung-co-ma-qr-ho-kinh-doanh-5138920.html",
       "title": "Loạt chủ tài khoản bỗng dưng có mã QR hộ kinh doanh",
       "sent_at": "2026-11-03T11:00:22.963359+07:00"
@@ -1499,6 +1459,46 @@
       "url": "https://www.businessinsider.com/the-next-chapter-of-business-insider",
       "title": "The next chapter of Business Insider",
       "sent_at": "2026-12-03T01:25:24.045750+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/san-xuat-soi-dong-cuoi-nam-5152066.html",
+      "title": "Sản xuất sôi động cuối năm",
+      "sent_at": "2026-12-04T05:15:09.232773+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/khoan-dau-tu-cua-ong-pham-nhat-vuong-lot-nhom-nhung-thuong-vu-lon-nhat-nam-5152019.html",
+      "title": "Khoản đầu tư của ông Phạm Nhật Vượng lọt nhóm những thương vụ lớn nhất năm",
+      "sent_at": "2026-12-04T05:15:09.232773+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/tang-tuoi-nghi-huu-luong-huu-duoc-tinh-the-nao-5151867.html",
+      "title": "Tăng tuổi nghỉ hưu, lương hưu được tính thế nào?",
+      "sent_at": "2026-12-04T05:15:09.232773+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/nui-nut-dai-hon-100-m-de-doa-hon-400-nguoi-o-gia-lai-5152087.html",
+      "title": "Núi nứt dài hơn 100 m, đe dọa hơn 400 người ở Gia Lai",
+      "sent_at": "2026-12-04T05:15:09.232773+07:00"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.03183",
+      "title": "Critical Sequence Length: A Note on How Document Structure Bounds Gradient-Noise Reduction",
+      "sent_at": "2026-12-04T05:15:09.232773+07:00"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.03329",
+      "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+      "sent_at": "2026-12-04T05:15:09.232773+07:00"
+    },
+    {
+      "url": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu",
+      "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
+      "sent_at": "2026-12-04T05:15:09.232773+07:00"
+    },
+    {
+      "url": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
+      "title": "10 AI DevTools You’ll Wish You Discovered Earlier",
+      "sent_at": "2026-12-04T05:15:09.232773+07:00"
     }
   ]
 }
