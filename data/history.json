@@ -1,56 +1,6 @@
 {
   "sent_papers": [
     {
-      "url": "https://vnexpress.net/loat-chu-tai-khoan-bong-dung-co-ma-qr-ho-kinh-doanh-5138920.html",
-      "title": "Loạt chủ tài khoản bỗng dưng có mã QR hộ kinh doanh",
-      "sent_at": "2026-11-03T11:00:22.963359+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/xe-may-noi-hang-dai-tren-lan-uu-tien-xe-dap-o-tp-hcm-5139929.html",
-      "title": "Xe máy nối hàng dài trên làn ưu tiên xe đạp ở TP HCM",
-      "sent_at": "2026-11-03T11:00:22.963359+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/nguoi-di-bo-the-duc-bi-xe-container-tong-tu-vong-5140006.html",
-      "title": "Người đi bộ thể dục bị xe container tông tử vong",
-      "sent_at": "2026-11-03T11:00:22.963359+07:00"
-    },
-    {
-      "url": "https://huggingface.co/papers/2610.41216",
-      "title": "TinyAstral: Transferring Self-Evolving Harnesses to Tiny Generalist Manipulation Agents",
-      "sent_at": "2026-11-03T11:00:22.963359+07:00"
-    },
-    {
-      "url": "https://huggingface.co/papers/2610.27954",
-      "title": "Lost in Recovery: Demystifying Recovery Behavior of Computer-Use Agents via Goal-Oriented Action Replay",
-      "sent_at": "2026-11-03T11:00:22.963359+07:00"
-    },
-    {
-      "url": "https://news.ycombinator.com/item?id=50347006",
-      "title": "Ask HN: Why is it so hard to promote/market even when the product seems right",
-      "sent_at": "2026-11-03T11:00:22.963359+07:00"
-    },
-    {
-      "url": "https://apps.apple.com/ca/app/synvora-skin-ai-face-scan/id6795908716",
-      "title": "Show HN: Synvora – a skincare app that tells you when a product is a bad match",
-      "sent_at": "2026-11-03T11:00:22.963359+07:00"
-    },
-    {
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/openai-considers-rebranding-data-centers-to-ai-compute-campuses-as-data-center-backlash-intensifies-company-reportedly-sees-2028-presidential-election-becoming-an-ai-issue",
-      "title": "OpenAI considers rebranding data centers to 'AI compute campuses\"",
-      "sent_at": "2026-11-03T11:00:22.963359+07:00"
-    },
-    {
-      "url": "https://github.com/boranfurkan/trustworthy-data-analysis",
-      "title": "A benchmark of data-analysis traps for coding agents",
-      "sent_at": "2026-11-03T11:00:22.963359+07:00"
-    },
-    {
-      "url": "https://www.kdnuggets.com/running-llms-locally-does-not-mean-your-data-is-safe-what-coheres-study-reveals",
-      "title": "Running LLMs Locally Does Not Mean Your Data Is Safe: What Cohere’s Study Reveals",
-      "sent_at": "2026-11-03T11:00:22.963359+07:00"
-    },
-    {
       "url": "https://www.kdnuggets.com/5-ai-certifications-worth-paying-for-in-2026-and-which-to-skip",
       "title": "5 AI Certifications Worth Paying For in 2026 (And Which to Skip)",
       "sent_at": "2026-11-03T11:00:22.963359+07:00"
@@ -1499,6 +1449,56 @@
       "url": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
       "title": "10 AI DevTools You’ll Wish You Discovered Earlier",
       "sent_at": "2026-12-04T05:15:09.232773+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/cuc-thue-se-uu-tien-ho-tro-kieu-bao-xu-ly-vuong-mac-ve-thue-5152357.html",
+      "title": "Cục Thuế: Sẽ ưu tiên hỗ trợ kiều bào xử lý vướng mắc về thuế",
+      "sent_at": "2026-12-04T18:38:53.709726+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/chung-khoan-tang-theo-da-mua-rong-cua-khoi-ngoai-5152437.html",
+      "title": "Chứng khoán tăng theo đà mua ròng của khối ngoại",
+      "sent_at": "2026-12-04T18:38:53.709726+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/khong-hop-thuc-hoa-sai-pham-o-12-du-an-muong-thanh-5152494.html",
+      "title": "'Không hợp thức hóa sai phạm' ở 12 dự án Mường Thanh",
+      "sent_at": "2026-12-04T18:38:53.709726+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/cao-toc-trung-luong-my-thuan-dong-mot-chieu-ban-dem-trong-10-ngay-5152484.html",
+      "title": "Cao tốc Trung Lương - Mỹ Thuận đóng một chiều ban đêm trong 10 ngày",
+      "sent_at": "2026-12-04T18:38:53.709726+07:00"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.06003",
+      "title": "Towards Training Your Language Flow Model from Scratch",
+      "sent_at": "2026-12-04T18:38:53.709726+07:00"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.04520",
+      "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
+      "sent_at": "2026-12-04T18:38:53.709726+07:00"
+    },
+    {
+      "url": "https://vertexfrontier.com/data-pipeline-design-patterns",
+      "title": "Data Pipeline Design Patterns: 9 Fixes for the Failures Every Pipeline Hits",
+      "sent_at": "2026-12-04T18:38:53.709726+07:00"
+    },
+    {
+      "url": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56",
+      "title": "Anthropic data centre partner looks to raise $5B in first post-IPO deal",
+      "sent_at": "2026-12-04T18:38:53.709726+07:00"
+    },
+    {
+      "url": "https://www.kdnuggets.com/a-guide-to-conformal-prediction",
+      "title": "Can Your Model Admit When It’s Unsure? A Guide to Conformal Prediction",
+      "sent_at": "2026-12-04T18:38:53.709726+07:00"
+    },
+    {
+      "url": "https://aisciencetracker.org/research-problems.html",
+      "title": "Open problems in science in the time of AI",
+      "sent_at": "2026-12-04T18:38:53.709726+07:00"
     }
   ]
 }
