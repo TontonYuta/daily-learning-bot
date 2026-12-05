@@ -1,56 +1,6 @@
 {
   "sent_papers": [
     {
-      "url": "https://www.kdnuggets.com/5-ai-certifications-worth-paying-for-in-2026-and-which-to-skip",
-      "title": "5 AI Certifications Worth Paying For in 2026 (And Which to Skip)",
-      "sent_at": "2026-11-03T11:00:22.963359+07:00"
-    },
-    {
-      "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-294",
-      "title": "Data Engineering Weekly #294",
-      "sent_at": "2026-11-03T11:00:22.963359+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/mot-co-dong-nha-nuoc-muon-thoai-het-von-khoi-eximbank-5140444.html",
-      "title": "Một cổ đông Nhà nước muốn thoái hết vốn khỏi Eximbank",
-      "sent_at": "2026-11-04T10:08:22.400690+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/hong-tao-trung-quoc-re-chua-tung-co-5140362.html",
-      "title": "Hồng táo Trung Quốc 'rẻ chưa từng có'",
-      "sent_at": "2026-11-04T10:08:22.400690+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/tien-thue-nha-chi-nen-chiem-10-15-thu-nhap-5140299.html",
-      "title": "'Tiền thuê nhà chỉ nên chiếm 10-15% thu nhập'",
-      "sent_at": "2026-11-04T10:08:22.400690+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/dien-mao-san-thong-nhat-gan-tram-tuoi-sau-cai-tao-5139923.html",
-      "title": "Diện mạo sân Thống Nhất gần trăm tuổi sau cải tạo",
-      "sent_at": "2026-11-04T10:08:22.400690+07:00"
-    },
-    {
-      "url": "https://huggingface.co/papers/2611.02079",
-      "title": "ParetoSaddler: Pareto-Guided Optimization of Agent Harnesses for Quality and Cost",
-      "sent_at": "2026-11-04T10:08:22.400690+07:00"
-    },
-    {
-      "url": "https://huggingface.co/papers/2611.02737",
-      "title": "MoviEdit: Long-form Multi-Shot Video Editing Made Easy",
-      "sent_at": "2026-11-04T10:08:22.400690+07:00"
-    },
-    {
-      "url": "https://www.kdnuggets.com/using-llm-summarization-in-your-scikit-learn-pipelines-with-scikit-llm",
-      "title": "Using LLM Summarization in Your Scikit-Learn Pipelines with Scikit-LLM",
-      "sent_at": "2026-11-04T10:08:22.400690+07:00"
-    },
-    {
-      "url": "https://www.kdnuggets.com/8-llm-inference-frameworks-you-should-try-in-2026",
-      "title": "8 LLM Inference Frameworks You Should Try in 2026",
-      "sent_at": "2026-11-04T10:08:22.400690+07:00"
-    },
-    {
       "url": "https://vnexpress.net/gia-vang-moi-nhat-hom-nay-ngay-5-11-5141000.html",
       "title": "Giá vàng miếng lên cao nhất gần một tháng",
       "sent_at": "2026-11-05T10:40:47.371616+07:00"
@@ -1499,6 +1449,56 @@
       "url": "https://aisciencetracker.org/research-problems.html",
       "title": "Open problems in science in the time of AI",
       "sent_at": "2026-12-04T18:38:53.709726+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/bitcoin-mat-gan-70-gia-tri-tu-dinh-lich-su-5152634.html",
+      "title": "Bitcoin mất gần 70% giá trị từ đỉnh lịch sử",
+      "sent_at": "2026-12-05T11:39:57.842717+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/moi-luong-vang-mieng-tang-2-5-trieu-dong-5152645.html",
+      "title": "Mỗi lượng vàng miếng tăng 2,5 triệu đồng",
+      "sent_at": "2026-12-05T11:39:57.842717+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/nha-nut-toac-mai-do-sap-sau-vu-chay-no-o-tp-hcm-5152600.html",
+      "title": "Nhà nứt toác, mái đổ sập sau vụ cháy nổ ở TP HCM",
+      "sent_at": "2026-12-05T11:39:57.842717+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/nhom-nao-duoc-dong-bhxh-mot-lan-cho-thoi-gian-thieu-de-huong-luong-huu-5152209.html",
+      "title": "Nhóm nào được đóng BHXH một lần cho thời gian thiếu để hưởng lương hưu?",
+      "sent_at": "2026-12-05T11:39:57.842717+07:00"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.04936",
+      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+      "sent_at": "2026-12-05T11:39:57.842717+07:00"
+    },
+    {
+      "url": "https://huggingface.co/papers/2610.10703",
+      "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
+      "sent_at": "2026-12-05T11:39:57.842717+07:00"
+    },
+    {
+      "url": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever",
+      "title": "Forget LLMs: Next-Concept Modeling Could Change AI Forever",
+      "sent_at": "2026-12-05T11:39:57.842717+07:00"
+    },
+    {
+      "url": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows",
+      "title": "5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama",
+      "sent_at": "2026-12-05T11:39:57.842717+07:00"
+    },
+    {
+      "url": "https://chromewebstore.google.com/detail/kiwibasil-mangomint-data/kikibklpcknkalleefmpbonbiibbghfa",
+      "title": "Show HN: KiwiBasil – MangoMint Data Export",
+      "sent_at": "2026-12-05T11:39:57.842717+07:00"
+    },
+    {
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "title": "Chamberlain is giving itself a permanent license to your data",
+      "sent_at": "2026-12-05T11:39:57.842717+07:00"
     }
   ]
 }
