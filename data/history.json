@@ -1,56 +1,6 @@
 {
   "sent_papers": [
     {
-      "url": "https://vnexpress.net/gia-vang-giam-3-5-trieu-xuong-sat-141-trieu-dong-5141437.html",
-      "title": "Giá vàng giảm 3,5 triệu, xuống sát 141 triệu đồng",
-      "sent_at": "2026-11-06T10:36:13.125460+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/ba-ngo-thi-van-hanh-lam-chu-tich-yeah1-5141449.html",
-      "title": "Bà Ngô Thị Vân Hạnh làm Chủ tịch Yeah1",
-      "sent_at": "2026-11-06T10:36:13.125460+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/ha-noi-du-kien-di-doi-cu-dan-khoi-246-can-ho-o-kim-van-kim-lu-5141338.html",
-      "title": "Hà Nội dự kiến di dời cư dân khỏi 246 căn hộ ở Kim Văn - Kim Lũ",
-      "sent_at": "2026-11-06T10:36:13.125460+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/nuoi-1-000-dan-ong-thao-duoc-tren-nui-that-son-5137703.html",
-      "title": "Nuôi 1.000 đàn ong thảo dược trên núi Thất Sơn",
-      "sent_at": "2026-11-06T10:36:13.125460+07:00"
-    },
-    {
-      "url": "https://huggingface.co/papers/2611.07854",
-      "title": "Towards Foundation Decision Models: Drex",
-      "sent_at": "2026-11-06T10:36:13.125460+07:00"
-    },
-    {
-      "url": "https://huggingface.co/papers/2611.06425",
-      "title": "D3D: Decoupled Diffusion Drafting for Asynchronous Speculative Decoding",
-      "sent_at": "2026-11-06T10:36:13.125460+07:00"
-    },
-    {
-      "url": "https://www.plnt.net",
-      "title": "Drone-Based Inventory Management for Nurseries",
-      "sent_at": "2026-11-06T10:36:13.125460+07:00"
-    },
-    {
-      "url": "https://makermaker.ai/breakthroughs/inference/simulation",
-      "title": "Show HN: Inference business simulator – don't go broke, rent GPUs, serve tokens",
-      "sent_at": "2026-11-06T10:36:13.125460+07:00"
-    },
-    {
-      "url": "https://zenodo.org/records/23989544",
-      "title": "DimuonScope: SVG Instrument Real-Time Kinematic Topology Detection.CMS Open Data",
-      "sent_at": "2026-11-06T10:36:13.125460+07:00"
-    },
-    {
-      "url": "https://www.fgc.org.br/comunicado",
-      "title": "Brazilian Credit Guarantor Fund Data Breach Affecting PII and Payout Data",
-      "sent_at": "2026-11-06T10:36:13.125460+07:00"
-    },
-    {
       "url": "https://www.kdnuggets.com/web-scraping-7000-pages-in-3-minutes-with-python-and-olostep",
       "title": "Web Scraping 7,000 Pages in 3 Minutes with Python and Olostep",
       "sent_at": "2026-11-06T10:36:13.125460+07:00"
@@ -1499,6 +1449,56 @@
       "url": "https://www.forbes.com/sites/dianehamilton/2026/12/03/how-ai-is-changing-the-value-of-engineering-sales-and-experience",
       "title": "How AI Is Changing the Value of Engineering, Sales, and Experience",
       "sent_at": "2026-12-06T11:12:20.681224+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/vi-sao-chung-khoan-chua-bung-no-du-lai-suat-tiet-kiem-dan-ha-nhiet-5153059.html",
+      "title": "Vì sao chứng khoán chưa bùng nổ dù lãi suất tiết kiệm dần hạ nhiệt?",
+      "sent_at": "2026-12-07T11:28:27.371670+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/chuyen-gia-nghieng-ve-kich-ban-gia-vang-di-len-tuan-nay-5152923.html",
+      "title": "Chuyên gia nghiêng về kịch bản giá vàng đi lên tuần này",
+      "sent_at": "2026-12-07T11:28:27.371670+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/tp-hcm-lan-dau-thu-ngan-sach-vuot-mot-trieu-ty-dong-5153150.html",
+      "title": "TP HCM lần đầu thu ngân sách vượt một triệu tỷ đồng",
+      "sent_at": "2026-12-07T11:28:27.371670+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/chu-tich-quoc-hoi-luat-khong-chi-mo-duong-ma-phai-sua-duong-5153115.html",
+      "title": "Chủ tịch Quốc hội: Luật không chỉ mở đường mà phải sửa đường",
+      "sent_at": "2026-12-07T11:28:27.371670+07:00"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.03336",
+      "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+      "sent_at": "2026-12-07T11:28:27.371670+07:00"
+    },
+    {
+      "url": "https://huggingface.co/papers/2611.35062",
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "sent_at": "2026-12-07T11:28:27.371670+07:00"
+    },
+    {
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "sent_at": "2026-12-07T11:28:27.371670+07:00"
+    },
+    {
+      "url": "https://www.drawox.online",
+      "title": "DrawOx – AI-powered construction management platform",
+      "sent_at": "2026-12-07T11:28:27.371670+07:00"
+    },
+    {
+      "url": "https://www.reddit.com/r/shadcn/s/AjELaHCMjs",
+      "title": "Show HN: Shadcn-table: open-source data table library with everything built in",
+      "sent_at": "2026-12-07T11:28:27.371670+07:00"
+    },
+    {
+      "url": "https://www.courthousenews.com/parched-arizonans-demand-spacex-answer-data-center-concerns",
+      "title": "Parched Arizonans demand SpaceX answer data center concerns",
+      "sent_at": "2026-12-07T11:28:27.371670+07:00"
     }
   ]
 }
