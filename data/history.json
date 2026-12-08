@@ -1,76 +1,6 @@
 {
   "sent_papers": [
     {
-      "url": "https://www.kdnuggets.com/web-scraping-7000-pages-in-3-minutes-with-python-and-olostep",
-      "title": "Web Scraping 7,000 Pages in 3 Minutes with Python and Olostep",
-      "sent_at": "2026-11-06T10:36:13.125460+07:00"
-    },
-    {
-      "url": "https://www.kdnuggets.com/what-i-did-with-hermes-agent-ollama-local-models",
-      "title": "What I Did with Hermes Agent, Ollama & Local Models",
-      "sent_at": "2026-11-06T10:36:13.125460+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/quoc-hoi-giao-muc-tieu-gdp-2027-tang-tu-10-5141797.html",
-      "title": "Quốc hội giao mục tiêu GDP 2027 tăng từ 10%",
-      "sent_at": "2026-11-07T10:06:14.270218+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/nguoi-phu-nu-me-trong-giong-cay-la-5132127.html",
-      "title": "Người phụ nữ mê trồng giống cây lạ",
-      "sent_at": "2026-11-07T10:06:14.270218+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/trung-tam-xa-bac-ha-ngap-gan-mot-met-oto-mac-ket-trong-lu-5141798.html",
-      "title": "Trung tâm xã Bắc Hà ngập gần một mét, ôtô mắc kẹt trong lũ",
-      "sent_at": "2026-11-07T10:06:14.270218+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/loay-hoay-tim-dia-chi-vi-duong-trung-ten-o-tp-hcm-5141353.html",
-      "title": "Loay hoay tìm địa chỉ vì đường trùng tên ở TP HCM",
-      "sent_at": "2026-11-07T10:06:14.270218+07:00"
-    },
-    {
-      "url": "https://huggingface.co/papers/2611.06500",
-      "title": "Tools Need Not Speak in Text: Latent Context Compression for Agents",
-      "sent_at": "2026-11-07T10:06:14.270218+07:00"
-    },
-    {
-      "url": "https://huggingface.co/papers/2611.06498",
-      "title": "Signed but Steerable: Measuring and Closing the Text-Vector Integrity Gap in Offline Retrieval-Augmented Generation",
-      "sent_at": "2026-11-07T10:06:14.270218+07:00"
-    },
-    {
-      "url": "https://ajx.dev",
-      "title": "Show HN: AJX – Find out where AI agents get stuck using your product",
-      "sent_at": "2026-11-07T10:06:14.270218+07:00"
-    },
-    {
-      "url": "https://www.theverge.com/news/1029248/tsmc-is-apparently-considering-getting-into-the-ram-business-at-the-request-of-nvidia",
-      "title": "TSMC is considering getting into the RAM business at the request of Nvidia",
-      "sent_at": "2026-11-07T10:06:14.270218+07:00"
-    },
-    {
-      "url": "https://www.wsj.com/business/retail/seth-dallaire-walmart-ef8827b5",
-      "title": "His Job Is to Turn Walmart's Customer Data into Profit",
-      "sent_at": "2026-11-07T10:06:14.270218+07:00"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-06/ecb-considers-review-of-banks-data-center-lending-as-fears-rise",
-      "title": "ECB considers review of bank data center lending on AI risk",
-      "sent_at": "2026-11-07T10:06:14.270218+07:00"
-    },
-    {
-      "url": "https://aeon.co/ideas/black-holes-are-simpler-than-forests-and-science-has-its-limits",
-      "title": "Black holes are simpler than forests and science has its limits(2017)",
-      "sent_at": "2026-11-07T10:06:14.270218+07:00"
-    },
-    {
-      "url": "https://prod.codes/blog/reverse-engineering-with-ai-your-decompiler-can-lie-to-you",
-      "title": "Reverse Engineering with AI: Your Decompiler Can Lie to You",
-      "sent_at": "2026-11-07T10:06:14.270218+07:00"
-    },
-    {
       "url": "https://vnexpress.net/trung-quoc-mua-vang-24-thang-lien-tiep-5142073.html",
       "title": "Trung Quốc mua vàng 24 tháng liên tiếp",
       "sent_at": "2026-11-08T09:39:52.925698+07:00"
@@ -1499,6 +1429,76 @@
       "url": "https://www.courthousenews.com/parched-arizonans-demand-spacex-answer-data-center-concerns",
       "title": "Parched Arizonans demand SpaceX answer data center concerns",
       "sent_at": "2026-12-07T11:28:27.371670+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/giai-ngoai-hang-anh-co-the-sap-duoc-dat-cuoc-hop-phap-tai-viet-nam-5153743.html",
+      "title": "Giải Ngoại hạng Anh có thể sắp được đặt cược hợp pháp tại Việt Nam",
+      "sent_at": "2026-12-08T15:29:33.350880+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/du-an-khi-ca-voi-xanh-tren-10-ty-usd-co-the-tai-khoi-dong-tu-2027-5153650.html",
+      "title": "Dự án khí Cá Voi Xanh trên 10 tỷ USD có thể tái khởi động từ 2027",
+      "sent_at": "2026-12-08T15:29:33.350880+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/an-giang-thanh-lap-so-ngoai-vu-hop-nhat-hai-so-5153801.html",
+      "title": "An Giang thành lập Sở Ngoại vụ, hợp nhất hai sở",
+      "sent_at": "2026-12-08T15:29:33.350880+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/hinh-tuong-thanh-giong-cuoi-ngua-sat-tai-tong-duyet-trien-lam-quoc-phong-5153750.html",
+      "title": "Hình tượng Thánh Gióng cưỡi ngựa sắt tại tổng duyệt triển lãm quốc phòng",
+      "sent_at": "2026-12-08T15:29:33.350880+07:00"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.07980",
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "sent_at": "2026-12-08T15:29:33.350880+07:00"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.03308",
+      "title": "CHARM: Compressible Hilbert Order Autoregressive Model for Image Generation",
+      "sent_at": "2026-12-08T15:29:33.350880+07:00"
+    },
+    {
+      "url": "https://linear.app",
+      "title": "Linear – The System for Product Development",
+      "sent_at": "2026-12-08T15:29:33.350880+07:00"
+    },
+    {
+      "url": "https://localserviceadsranking.com/sample",
+      "title": "A map of where a business ranks in Google's Local Services Ads",
+      "sent_at": "2026-12-08T15:29:33.350880+07:00"
+    },
+    {
+      "url": "https://truvisits.app",
+      "title": "Which analytics platform do you use to track your visitors?",
+      "sent_at": "2026-12-08T15:29:33.350880+07:00"
+    },
+    {
+      "url": "https://www.linusakesson.net/programming/rp2350/dreq.php",
+      "title": "Making Sense of RP2350 DMA Data Requests",
+      "sent_at": "2026-12-08T15:29:33.350880+07:00"
+    },
+    {
+      "url": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
+      "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
+      "sent_at": "2026-12-08T15:29:33.350880+07:00"
+    },
+    {
+      "url": "https://www.kdnuggets.com/automating-schema-evolution-adding-dropping-and-renaming-columns-without-breaking-pipelines",
+      "title": "Automating Schema Evolution: Adding, Dropping, and Renaming Columns Without Breaking Pipelines",
+      "sent_at": "2026-12-08T15:29:33.350880+07:00"
+    },
+    {
+      "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-299",
+      "title": "Data Engineering Weekly #299",
+      "sent_at": "2026-12-08T15:29:33.350880+07:00"
+    },
+    {
+      "url": "https://invntr.dev",
+      "title": "Show HN: Invntr – Sandboxed engineering lab and blind AI peer review (Rust)",
+      "sent_at": "2026-12-08T15:29:33.350880+07:00"
     }
   ]
 }
