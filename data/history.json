@@ -1,36 +1,6 @@
 {
   "sent_papers": [
     {
-      "url": "https://vnexpress.net/trung-quoc-mua-vang-24-thang-lien-tiep-5142073.html",
-      "title": "Trung Quốc mua vàng 24 tháng liên tiếp",
-      "sent_at": "2026-11-08T09:39:52.925698+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/truong-hoc-my-tim-cach-giam-thai-nua-trieu-tan-do-an-thua-5141962.html",
-      "title": "Trường học Mỹ tìm cách giảm thải nửa triệu tấn đồ ăn thừa",
-      "sent_at": "2026-11-08T09:39:52.925698+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/23-tuoi-lam-truong-thon-hon-1-800-dan-5141975.html",
-      "title": "23 tuổi làm trưởng thôn hơn 1.800 dân",
-      "sent_at": "2026-11-08T09:39:52.925698+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/tp-hcm-ban-phao-hoa-tam-cao-ba-diem-ngay-24-11-5141981.html",
-      "title": "TP HCM bắn pháo hoa tầm cao ba điểm ngày 24/11",
-      "sent_at": "2026-11-08T09:39:52.925698+07:00"
-    },
-    {
-      "url": "https://huggingface.co/papers/2611.04386",
-      "title": "StepX-OPD: Rethinking Multi-Teacher On-Policy Distillation in Diffusion Models",
-      "sent_at": "2026-11-08T09:39:52.925698+07:00"
-    },
-    {
-      "url": "https://techcrunch.com/2026/11/07/after-the-midterms-things-are-looking-rocky-for-elon-musk-and-data-centers",
-      "title": "After the midterms, things are looking rocky for Elon Musk and data centers",
-      "sent_at": "2026-11-08T09:39:52.925698+07:00"
-    },
-    {
       "url": "https://research.oguzbilgic.com/theses/maximum-viable-product?update=11",
       "title": "MVP Was a Hack: The boundary moves from product to customer",
       "sent_at": "2026-11-08T09:39:52.925698+07:00"
@@ -1499,6 +1469,36 @@
       "url": "https://invntr.dev",
       "title": "Show HN: Invntr – Sandboxed engineering lab and blind AI peer review (Rust)",
       "sent_at": "2026-12-08T15:29:33.350880+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/viet-nam-my-hoan-tat-dam-phan-thuong-mai-doi-ung-5154169.html",
+      "title": "Việt Nam - Mỹ hoàn tất đàm phán thương mại đối ứng",
+      "sent_at": "2026-12-09T14:51:19.048760+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/nhieu-ngan-hang-van-tra-lai-trai-phieu-hon-9-6-mot-nam-5154132.html",
+      "title": "Nhiều ngân hàng vẫn trả lãi trái phiếu hơn 9,6% một năm",
+      "sent_at": "2026-12-09T14:51:19.048760+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/hai-nu-nhan-vien-gac-chan-cuu-nguoi-truoc-mui-tau-hoa-5154167.html",
+      "title": "Hai nữ nhân viên gác chắn cứu người trước mũi tàu hỏa",
+      "sent_at": "2026-12-09T14:51:19.048760+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/xe-tai-tuot-doc-tong-lien-hoan-be-gai-tu-vong-5154162.html",
+      "title": "Xe tải tuột dốc tông liên hoàn, bé gái tử vong",
+      "sent_at": "2026-12-09T14:51:19.048760+07:00"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.08251",
+      "title": "Off-Policy Hindsight Distillation",
+      "sent_at": "2026-12-09T14:51:19.048760+07:00"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.09310",
+      "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+      "sent_at": "2026-12-09T14:51:19.048760+07:00"
     }
   ]
 }
