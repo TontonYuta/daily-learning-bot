@@ -1,51 +1,6 @@
 {
   "sent_papers": [
     {
-      "url": "https://research.oguzbilgic.com/theses/maximum-viable-product?update=11",
-      "title": "MVP Was a Hack: The boundary moves from product to customer",
-      "sent_at": "2026-11-08T09:39:52.925698+07:00"
-    },
-    {
-      "url": "https://news.ycombinator.com/item?id=50407630",
-      "title": "Ask HN: What makes a good product demo video?",
-      "sent_at": "2026-11-08T09:39:52.925698+07:00"
-    },
-    {
-      "url": "https://www.science.org/content/article/wearable-device-makers-are-harvesting-brain-data-train-ai-without-telling-users",
-      "title": "The scramble for your brain data",
-      "sent_at": "2026-11-08T09:39:52.925698+07:00"
-    },
-    {
-      "url": "https://news.ycombinator.com/item?id=50406647",
-      "title": "Ask HN: What would happen to GPTs if everyone just fed them fake data?",
-      "sent_at": "2026-11-08T09:39:52.925698+07:00"
-    },
-    {
-      "url": "https://www.kdnuggets.com/2026/10/365careers/free-ai-and-data-courses-with-365-data-science-100-unlimited-access-until-nov-20",
-      "title": "Free AI and Data Courses with 365 Data Science: 100% Unlimited Access until Nov 20",
-      "sent_at": "2026-11-08T09:39:52.925698+07:00"
-    },
-    {
-      "url": "https://www.kdnuggets.com/how-to-give-your-ai-agent-memory",
-      "title": "How to Give Your AI Agent Memory",
-      "sent_at": "2026-11-08T09:39:52.925698+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/chu-nha-may-loc-dau-dung-quat-nang-muc-tieu-lai-ky-luc-5142212.html",
-      "title": "Chủ nhà máy lọc dầu Dung Quất nâng mục tiêu lãi kỷ lục",
-      "sent_at": "2026-11-09T09:55:23.561159+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/ssi-chung-khoan-co-the-tao-day-ngan-han-trong-thang-nay-5142164.html",
-      "title": "SSI: Chứng khoán có thể tạo đáy ngắn hạn trong tháng này",
-      "sent_at": "2026-11-09T09:55:23.561159+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/gia-lai-di-doi-khan-cap-nguoi-dan-o-nui-mot-do-mua-lon-5142245.html",
-      "title": "Gia Lai di dời khẩn cấp người dân ở núi Một do mưa lớn",
-      "sent_at": "2026-11-09T09:55:23.561159+07:00"
-    },
-    {
       "url": "https://vnexpress.net/ha-noi-mua-giong-nhieu-tuyen-duong-un-tac-5142256.html",
       "title": "Hà Nội mưa giông, nhiều tuyến đường ùn tắc",
       "sent_at": "2026-11-09T09:55:23.561159+07:00"
@@ -1499,6 +1454,51 @@
       "url": "https://huggingface.co/papers/2612.09310",
       "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
       "sent_at": "2026-12-09T14:51:19.048760+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/gia-usd-ngan-hang-dao-chieu-tang-khi-fed-nang-lai-suat-5154704.html",
+      "title": "Giá USD ngân hàng đảo chiều tăng khi Fed nâng lãi suất",
+      "sent_at": "2026-12-10T18:28:34.201443+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/co-phieu-hoa-sen-cua-ong-le-phuoc-vu-tang-tran-5154707.html",
+      "title": "Cổ phiếu Hoa Sen của ông Lê Phước Vũ tăng trần",
+      "sent_at": "2026-12-10T18:28:34.201443+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/dien-mao-cau-hinh-la-dua-tren-song-sai-gon-khi-len-den-5154383.html",
+      "title": "Diện mạo cầu hình lá dừa trên sông Sài Gòn khi lên đèn",
+      "sent_at": "2026-12-10T18:28:34.201443+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/chuyen-doi-mot-ha-rung-de-xu-ly-sat-lo-nui-o-quy-nhon-5154685.html",
+      "title": "Chuyển đổi một ha rừng để xử lý sạt lở núi ở Quy Nhơn",
+      "sent_at": "2026-12-10T18:28:34.201443+07:00"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.14481",
+      "title": "Text-to-Image Diffusion Distillation with Conditional Attraction and Marginal Repulsion",
+      "sent_at": "2026-12-10T18:28:34.201443+07:00"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.15426",
+      "title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
+      "sent_at": "2026-12-10T18:28:34.201443+07:00"
+    },
+    {
+      "url": "https://www.kdnuggets.com/running-a-sandboxed-coding-agent-a-practical-guide",
+      "title": "Running a Sandboxed Coding Agent: A Practical Guide",
+      "sent_at": "2026-12-10T18:28:34.201443+07:00"
+    },
+    {
+      "url": "https://www.kdnuggets.com/5-science-projects-you-can-run-with-ai-agents",
+      "title": "5 Science Projects You Can Run with AI Agents",
+      "sent_at": "2026-12-10T18:28:34.201443+07:00"
+    },
+    {
+      "url": "https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually",
+      "title": "The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026",
+      "sent_at": "2026-12-10T18:28:34.201443+07:00"
     }
   ]
 }
