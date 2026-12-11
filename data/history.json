@@ -1,66 +1,6 @@
 {
   "sent_papers": [
     {
-      "url": "https://vnexpress.net/ha-noi-mua-giong-nhieu-tuyen-duong-un-tac-5142256.html",
-      "title": "Hà Nội mưa giông, nhiều tuyến đường ùn tắc",
-      "sent_at": "2026-11-09T09:55:23.561159+07:00"
-    },
-    {
-      "url": "https://huggingface.co/papers/2611.04434",
-      "title": "Sketchpad: certified exact arithmetic with a small vision-language model",
-      "sent_at": "2026-11-09T09:55:23.561159+07:00"
-    },
-    {
-      "url": "https://techcrunch.com/2026/11/08/nvidia-says-its-investigating-ceo-jensen-huangs-relationship-with-possible-chinese-spy",
-      "title": "Nvidia will investigate CEO Jensen Huang’s relationship with possible Chinese spy",
-      "sent_at": "2026-11-09T09:55:23.561159+07:00"
-    },
-    {
-      "url": "https://www.kdnuggets.com/top-7-python-libraries-for-time-series-analysis-and-modeling",
-      "title": "Top 7 Python Libraries for Time Series Analysis and Modeling",
-      "sent_at": "2026-11-09T09:55:23.561159+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/nvidia-se-ra-sao-neu-vang-ceo-jensen-huang-5142743.html",
-      "title": "Nvidia sẽ ra sao nếu vắng CEO Jensen Huang?",
-      "sent_at": "2026-11-10T11:45:47.222274+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/cii-huy-dong-von-mo-rong-cao-toc-tp-hcm-trung-luong-my-thuan-5142760.html",
-      "title": "CII huy động vốn mở rộng cao tốc TP HCM - Trung Lương - Mỹ Thuận",
-      "sent_at": "2026-11-10T11:45:47.222274+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/dai-bieu-game-phim-nhac-phai-la-mui-nhon-cong-nghiep-van-hoa-5142732.html",
-      "title": "Đại biểu: Game, phim, nhạc phải là mũi nhọn công nghiệp văn hóa",
-      "sent_at": "2026-11-10T11:45:47.222274+07:00"
-    },
-    {
-      "url": "https://vnexpress.net/tau-hang-dai-124-m-mac-can-o-bien-sa-huynh-5142736.html",
-      "title": "Tàu hàng dài 124 m mắc cạn ở biển Sa Huỳnh",
-      "sent_at": "2026-11-10T11:45:47.222274+07:00"
-    },
-    {
-      "url": "https://huggingface.co/papers/2611.10690",
-      "title": "JoVox: Joint Hierarchical Flow Matching for Lightweight Voxel Generation",
-      "sent_at": "2026-11-10T11:45:47.222274+07:00"
-    },
-    {
-      "url": "https://huggingface.co/papers/2611.08452",
-      "title": "ReproBridge: Building Reproducibility into ML Research Artifacts",
-      "sent_at": "2026-11-10T11:45:47.222274+07:00"
-    },
-    {
-      "url": "https://flashstates.ai",
-      "title": "FlashStates Unlocking Flexible Hybrid State Management for Agentic LLM Inference",
-      "sent_at": "2026-11-10T11:45:47.222274+07:00"
-    },
-    {
-      "url": "https://github.com/hitSlop/slurp",
-      "title": "Product analytics events, nearly too cheap to meter",
-      "sent_at": "2026-11-10T11:45:47.222274+07:00"
-    },
-    {
       "url": "https://www.kdnuggets.com/can-ai-spot-data-leakage-before-your-model-hits-99-accuracy",
       "title": "Can AI Spot Data Leakage Before Your Model Hits 99% Accuracy?",
       "sent_at": "2026-11-10T11:45:47.222274+07:00"
@@ -1499,6 +1439,66 @@
       "url": "https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually",
       "title": "The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026",
       "sent_at": "2026-12-10T18:28:34.201443+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/tay-ninh-co-khu-cong-nghiep-hon-5-000-ty-dong-lien-ke-cang-quoc-te-long-an-5154956.html",
+      "title": "Tây Ninh có khu công nghiệp hơn 5.000 tỷ đồng, liền kề cảng quốc tế Long An",
+      "sent_at": "2026-12-11T19:14:32.065610+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/gia-usd-ngan-hang-cao-hon-thi-truong-tu-do-5155108.html",
+      "title": "Giá USD ngân hàng cao hơn thị trường tự do",
+      "sent_at": "2026-12-11T19:14:32.065610+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/lap-co-so-du-lieu-quoc-gia-chong-tham-nhung-lang-phi-5155128.html",
+      "title": "Lập cơ sở dữ liệu quốc gia chống tham nhũng, lãng phí",
+      "sent_at": "2026-12-11T19:14:32.065610+07:00"
+    },
+    {
+      "url": "https://vnexpress.net/thanh-hoa-tinh-xay-khu-lien-hop-the-thao-hon-2-100-ty-dong-5155053.html",
+      "title": "Thanh Hóa tính xây khu liên hợp thể thao hơn 2.100 tỷ đồng",
+      "sent_at": "2026-12-11T19:14:32.065610+07:00"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.16508",
+      "title": "Flow Model Post-Training as Representation Distribution Matching",
+      "sent_at": "2026-12-11T19:14:32.065610+07:00"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.13194",
+      "title": "TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation",
+      "sent_at": "2026-12-11T19:14:32.065610+07:00"
+    },
+    {
+      "url": "https://github.com/bilalnaseer/wsp-wordpress-mcp",
+      "title": "WSP MCP Free MCP Plugin for WordPress: Simplifying AI-Powered Website Management",
+      "sent_at": "2026-12-11T19:14:32.065610+07:00"
+    },
+    {
+      "url": "https://www.nextplatform.com/compute/2026/12/11/the-ai-xpu-business-is-still-accelerating-at-broadcom/5315969",
+      "title": "The AI XPU Business Is Still Accelerating at Broadcom",
+      "sent_at": "2026-12-11T19:14:32.065610+07:00"
+    },
+    {
+      "url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+      "title": "Russia's Plan to Shield Data Centers from Drone Attacks",
+      "sent_at": "2026-12-11T19:14:32.065610+07:00"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-024-07566-y",
+      "title": "AI models collapse when trained on recursively generated data",
+      "sent_at": "2026-12-11T19:14:32.065610+07:00"
+    },
+    {
+      "url": "https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama",
+      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
+      "sent_at": "2026-12-11T19:14:32.065610+07:00"
+    },
+    {
+      "url": "https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations",
+      "title": "7 Real-Time AI Models for Natural Voice Conversations",
+      "sent_at": "2026-12-11T19:14:32.065610+07:00"
     }
   ]
 }
